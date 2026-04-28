@@ -8,7 +8,7 @@
 # install.packages("ggplot2")
 
 # Load libraries
-library(dplyr)
+library(dplyr) #preproceccing de 
 library(forecast)
 library(ggplot2)
 
